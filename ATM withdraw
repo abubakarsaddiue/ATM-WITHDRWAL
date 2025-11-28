@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+void attemptwithdraw(int& balance, int amount){
+   balance=balance-amount;
+}
+int main(){
+    int balance, amount;
+    cout<<"enter your balance  ";
+    cin>>balance;
+    cout<<"enter your withdrwal amount  ";
+    cin>>amount;
+    attemptwithdraw(balance, amount);
+    cout<<"your balance is "<<balance;
+
+return 0;
+}
